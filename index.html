@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Navratri - Divine Celebration</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
+</head>
+<body>
+    <!-- Splash Screen -->
+    <div class="splash-screen" id="splashScreen">
+        <div class="splash-content">
+            <h1 class="splash-title">Happy Navratri</h1>
+            <div class="splash-subtitle">🌺 शभ नवरात्रि 🌺</div>
+            <div class="diya-animation">
+                <div class="diya"></div>
+                <div class="diya"></div>
+                <div class="diya"></div>
+            </div>
+            <div class="particle-container">
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+            </div>
+        </div>
+        <div class="splash-overlay"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="floating-nav" id="floatingNav">
+        <button class="nav-toggle" id="navToggle">
+            <span class="nav-icon">🔱</span>
+        </button>
+        <div class="nav-menu nav-menu-hidden" id="navMenu">
+            <a href="#hero" class="nav-link" data-section="hero">Home</a>
+            <a href="#navdurga" class="nav-link" data-section="navdurga">Navdurga</a>
+            <a href="#info" class="nav-link" data-section="info">Festival Info</a>
+            <a href="#share" class="nav-link" data-section="share">Share & Download</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="floating-elements">
+                <div class="floating-diya">🌸</div>
+                <div class="floating-diya">🌺</div>
+                <div class="floating-diya">ॐ</div>
+                <div class="floating-flower">🌺</div>
+                <div class="floating-flower">🌸</div>
+                <div class="floating-om">ॐ</div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title" ><img src="hero sec.png"></h1>
+            <p class="hero-subtitle">देहि सौभाग्यं आरोग्यं देहि मे परमं सुखम्।<br />
+          रूपं देहि जयं देहि यशो देहि द्रुष्टोजहि।</p>
+            <div class="rangoli-border"></div>
+            <button class="btn btn--primary hero-cta" onclick="document.getElementById('navdurga').scrollIntoView({behavior: 'smooth'})">
+                Explore Navdurga Gallery
+            </button>
+        </div>
+    </section>
+
+    <!-- Navdurga Section -->
+    <section class="navdurga-section" id="navdurga">
+        <div class="container">
+            <h2 class="section-title">The Nine Forms of Goddess Durga</h2>
+            <p class="section-subtitle">Click on each goddess to discover her divine story</p>
+            
+            <div class="gallery-controls">
+                <button class="btn btn--secondary" id="downloadAllBtn">📥 Download All Images</button>
+            </div>
+            
+            <div class="navdurga-grid">
+                <div class="devi-card" data-devi="1">
+                    <div class="devi-image">
+                        <div class="placeholder-goddess shailaputri-bg">
+                            <span class="goddess-symbol"><img src="Shailputri.jpg"></span>
+                        </div>
+                        <div class="day-badge">Day 1</div>
+                        <div class="color-indicator" style="background: #FBBF24;"></div>
+                        <button class="download-btn" data-devi="1" title="Download Image">📥</button>
+                    </div>
+                    <h3>Shailaputri</h3>
+                    <p class="devi-color">Yellow</p>
+                </div>
+
+                <div class="devi-card" data-devi="2">
+                    <div class="devi-image">
+                        <div class="placeholder-goddess brahmacharini-bg">
+                            <span class="goddess-symbol"><img src="Brahmacharini.jpg"></span>
+                        </div>
+                        <div class="day-badge">Day 2</div>
+                        <div class="color-indicator" style="background: #10B981;"></div>
+                        <button class="download-btn" data-devi="2" title="Download Image">📥</button>
+                    </div>
+                    <h3>Brahmacharini</h3>
+                    <p class="devi-color">Green</p>
+                </div>
+
+                <div class="devi-card" data-devi="3">
+                    <div class="devi-image">
+                        <div class="placeholder-goddess chandraghanta-bg">
+                            <span class="goddess-symbol"><img src="chandraghanta.jpg"></span>
+                        </div>
+                        <div class="day-badge">Day 3</div>
+                        <div class="color-indicator" style="background: #6B7280;"></div>
+                        <button class="download-btn" data-devi="3" title="Download Image">📥</button>
+                    </div>
+                    <h3>Chandraghanta</h3>
+                    <p class="devi-color">Grey</p>
+                </div>
+
+                <div class="devi-card" data-devi="4">
+                    <div class="devi-image">
+                        <div class="placeholder-goddess kushmanda-bg">
+                            <span class="goddess-symbol"><img src="kushmanda.jpg"></span>
+                        </div>
+                        <div class="day-badge">Day 4</div>
+                        <div class="color-indicator" style="background: #F97316;"></div>
+                        <button class="download-btn" data-devi="4" title="Download Image">📥</button>
+                    </div>
+                    <h3>Kushmanda</h3>
+                    <p class="devi-color">Orange</p>
+                </div>
+
+                <div class="devi-card" data-devi="5">
+                    <div class="devi-image">
+                        <div class="placeholder-goddess skandamata-bg">
+                            <span class="goddess-symbol"><img src="skandamata.jpg"></span>
+                        </div>
+                        <div class="day-badge">Day 5</div>
+                        <div class="color-indicator" style="background: #FFFFFF;"></div>
+                        <button class="download-btn" data-devi="5" title="Download Image">📥</button>
+                    </div>
+                    <h3>Skandamata</h3>
+                    <p class="devi-color">White</p>
+                </div>
+
+                <div class="devi-card" data-devi="6">
+                    <div class="devi-image">
+                        <div class="placeholder-goddess katyayani-bg">
+                            <span class="goddess-symbol"><img src="katyayani.jpg"></span>
+                        </div>
+                        <div class="day-badge">Day 6</div>
+                        <div class="color-indicator" style="background: #DC2626;"></div>
+                        <button class="download-btn" data-devi="6" title="Download Image">📥</button>
+                    </div>
+                    <h3>Katyayani</h3>
+                    <p class="devi-color">Red</p>
+                </div>
+
+                <div class="devi-card" data-devi="7">
+                    <div class="devi-image">
+                        <div class="placeholder-goddess kalaratri-bg">
+                            <span class="goddess-symbol"><img src="kalaratri.jpg"></span>
+                        </div>
+                        <div class="day-badge">Day 7</div>
+                        <div class="color-indicator" style="background: #1E40AF;"></div>
+                        <button class="download-btn" data-devi="7" title="Download Image">📥</button>
+                    </div>
+                    <h3>Kalaratri</h3>
+                    <p class="devi-color">Royal Blue</p>
+                </div>
+
+                <div class="devi-card" data-devi="8">
+                    <div class="devi-image">
+                        <div class="placeholder-goddess mahagauri-bg">
+                            <span class="goddess-symbol"><img src="mahagauri.jpg"></span>
+                        </div>
+                        <div class="day-badge">Day 8</div>
+                        <div class="color-indicator" style="background: #EC4899;"></div>
+                        <button class="download-btn" data-devi="8" title="Download Image">📥</button>
+                    </div>
+                    <h3>Mahagauri</h3>
+                    <p class="devi-color">Pink</p>
+                </div>
+
+                <div class="devi-card" data-devi="9">
+                    <div class="devi-image">
+                        <div class="placeholder-goddess siddhidhatri-bg">
+                            <span class="goddess-symbol"><img src="siddhidhatri.jpg"></span>
+                        </div>
+                        <div class="day-badge">Day 9</div>
+                        <div class="color-indicator" style="background: #7C3AED;"></div>
+                        <button class="download-btn" data-devi="9" title="Download Image">📥</button>
+                    </div>
+                    <h3>Siddhidhatri</h3>
+                    <p class="devi-color">Purple</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Devi Modal -->
+    <div class="modal modal-hidden" id="deviModal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-header">
+                <h2 id="modalTitle">Goddess Name</h2>
+                <div class="modal-day" id="modalDay">Day 1</div>
+                <div class="modal-color" id="modalColor">Yellow</div>
+            </div>
+            <div class="modal-body">
+                <div class="modal-section">
+                    <h3>🕉️ Mantra</h3>
+                    <p class="sanskrit-text" id="modalMantra">Om Devi Namah</p>
+                </div>
+                <div class="modal-section">
+                    <h3>📖 Divine Story</h3>
+                    <p id="modalStory">Story content here</p>
+                </div>
+                <div class="modal-section">
+                    <h3>🌟 Significance</h3>
+                    <p id="modalSignificance">Significance content here</p>
+                </div>
+                <div class="modal-section">
+                    <h3>🙏 Offerings</h3>
+                    <p id="modalOfferings">Offerings content here</p>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn--primary share-card-btn" id="shareCard">Share This Card</button>
+                <button class="btn btn--secondary download-card-btn" id="downloadCard">Download Card</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Festival Information Section -->
+    <section class="info-section" id="info">
+        <div class="container">
+            <h2 class="section-title">About Navratri</h2>
+            <div class="info-grid">
+                <div class="info-card festival-meaning">
+                    <h3>🎭 Festival Meaning</h3>
+                    <p>Navratri means 'nine nights' - a sacred period celebrating the Divine Feminine energy known as Shakti through nine forms of Goddess Durga.</p>
+                </div>
+                <div class="info-card significance">
+                    <h3>⚡ Significance</h3>
+                    <p>The festival celebrates the victory of good over evil, commemorating Goddess Durga's triumph over the demon Mahishasura. It represents spiritual renewal, inner transformation, and the power of dharma.</p>
+                </div>
+            </div>
+
+            <h3 class="rituals-title">Sacred Rituals</h3>
+            <div class="rituals-grid">
+                <div class="ritual-card ghatasthapana">
+                    <div class="ritual-icon">🏺</div>
+                    <h4>Ghatasthapana</h4>
+                    <p>The festival begins with installing a sacred pot filled with holy water, topped with coconut and mango leaves, symbolizing the presence of the Goddess.</p>
+                </div>
+                <div class="ritual-card puja">
+                    <div class="ritual-icon">🕯️</div>
+                    <h4>Daily Puja & Aarti</h4>
+                    <p>Each day devotees worship one of the nine forms with flowers, incense, lamps, and sacred mantras. Evening aarti with bells and devotional songs.</p>
+                </div>
+                <div class="ritual-card fasting">
+                    <div class="ritual-icon">🍎</div>
+                    <h4>Fasting (Vrat)</h4>
+                    <p>Many observe fasts eating only fruits, milk, and vrat-friendly foods while avoiding grains like wheat and rice for spiritual purification.</p>
+                </div>
+                <div class="ritual-card dance">
+                    <div class="ritual-icon">💃</div>
+                    <h4>Garba & Dandiya</h4>
+                    <p>Traditional circular dances performed around a lamp or deity image, symbolizing the cosmic dance of life and devotion.</p>
+                </div>
+                <div class="ritual-card kanya">
+                    <div class="ritual-icon">👧</div>
+                    <h4>Kanya Puja</h4>
+                    <p>On the 8th or 9th day, young girls representing the nine forms of Durga are worshipped, fed, and given gifts.</p>
+                </div>
+            </div>
+
+            <div class="celebrations-section">
+                <h3>🎉 How to Celebrate</h3>
+                <ul class="celebrations-list">
+                    <li>Visit temples and participate in community prayers</li>
+                    <li>Wear festival colors - each day has a specific color representing the goddess</li>
+                    <li>Prepare special foods and sweets as offerings</li>
+                    <li>Create beautiful rangoli designs and decorate homes with diyas</li>
+                    <li>Participate in cultural programs, music, and dance</li>
+                    <li>Read Durga Saptashati and chant mantras</li>
+                    <li>Give charity and help the needy</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Share & Download Section -->
+    <section class="share-section" id="share">
+        <div class="container">
+            <h2 class="section-title">Share the Blessings</h2>
+            
+            <!-- Personal Greeting Card -->
+            <div class="share-card">
+                <div class="share-form">
+                    <h3>Create Your Personal Greeting</h3>
+                    <div class="form-group">
+                        <label for="userName">Your Name:</label>
+                        <input type="text" id="userName" class="form-control" placeholder="Enter your name" autocomplete="off">
+                    </div>
+                    <button class="btn btn--primary" id="generateGreeting">Generate Greeting</button>
+                </div>
+                
+                <div class="greeting-preview greeting-hidden" id="greetingPreview">
+                    <div class="greeting-card">
+                        <div class="greeting-header">
+                            <h2>🪔 Happy Navratri 🪔</h2>
+                            <div class="greeting-decoration">
+                                <div class="rangoli-pattern">✨ 🌺 ✨</div>
+                            </div>
+                        </div>
+                        <div class="greeting-message">
+                            <p>May Goddess Durga bless you with health, happiness, and prosperity during these divine nine nights.</p>
+                            <p class="greeting-from">With warm wishes,<br><strong id="greetingName">Your Name</strong></p>
+                        </div>
+                    </div>
+                    <div class="share-buttons">
+                        <button class="btn btn--primary" id="downloadGreetingCard">📥 Download Card</button>
+                        <button class="btn btn--secondary" id="shareGreetingWhatsApp">💬 Share on WhatsApp</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Website Sharing -->
+            <div class="website-share-card">
+                <h3>Share This Webpage</h3>
+                <p>Spread the divine blessings of Navratri by sharing this webpage with your loved ones!</p>
+                
+                <div class="share-options-grid">
+                    <button class="share-option whatsapp" data-platform="whatsapp">
+                        <span class="share-icon">💬</span>
+                        <span>WhatsApp</span>
+                    </button>
+                    <button class="share-option facebook" data-platform="facebook">
+                        <span class="share-icon">📘</span>
+                        <span>Facebook</span>
+                    </button>
+                    <button class="share-option twitter" data-platform="twitter">
+                        <span class="share-icon">🐦</span>
+                        <span>Twitter</span>
+                    </button>
+                    <button class="share-option email" data-platform="email">
+                        <span class="share-icon">✉️</span>
+                        <span>Email</span>
+                    </button>
+                    <button class="share-option copy-link" id="copyLinkBtn">
+                        <span class="share-icon">🔗</span>
+                        <span>Copy Link</span>
+                    </button>
+                </div>
+
+            
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Navratri Celebration. May the divine blessings of Maa Durga be with you always. 🙏</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
